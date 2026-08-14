@@ -16,7 +16,7 @@
 
 ## 🧠 About Me
 
-I'm a **Senior Backend Engineer** with **10+ years of experience** designing, modernizing and delivering backend systems in complex enterprise environments. **Java/Spring Boot** is my primary backend stack; over the last three years, I have also built backend services, automation and applied AI workflows with **Python/FastAPI**.
+I'm a **Senior Backend Engineer** with **10+ years of experience** designing, modernising and delivering backend systems in complex enterprise environments. **Java/Spring Boot** is my primary backend stack. During the last three years, I have also built backend services, automation and applied AI workflows with **Python/FastAPI**.
 
 My core expertise includes:
 
@@ -25,10 +25,10 @@ My core expertise includes:
 - 🧱 **Domain-Driven Design**, **Hexagonal Architecture** and event-driven systems
 - 📨 **Kafka** and reliable synchronous/asynchronous integrations
 - ☁️ Cloud-native backend delivery with **GCP, AWS, Kubernetes and Docker**
-- 🧭 Architecture-level judgment and hands-on technical leadership through **RFCs/ADRs**, mentoring and code reviews
-- 🤖 Applied **AI integration** with LLM-enabled backends, LangGraph, RAG and tool orchestration
+- 🧭 Architecture decisions, **RFCs/ADRs**, mentoring and code reviews
+- 🤖 Applied AI integration with LLM-backed services, LangGraph, RAG and tool orchestration
 
-I bring software architecture, system design and hands-on technical leadership while staying close to implementation, reviews and delivery.
+I help teams make sound architectural decisions without stepping away from implementation, reviews or delivery.
 
 ---
 
@@ -50,11 +50,11 @@ I bring software architecture, system design and hands-on technical leadership w
 
 ## 🧪 Architecture, Quality & Delivery
 
-I combine architecture-level judgment with hands-on implementation and delivery:
+I combine architecture work with implementation and delivery:
 
 > 🧱 Clear boundaries, maintainable designs and explicit architectural trade-offs  
 > 🧪 Automated testing across unit, integration and end-to-end levels  
-> 📝 Spec-driven development: Markdown requirements and technical constraints, repository guidance, implementation plans and verifiable delivery  
+> 📝 Spec-driven delivery: short written specifications that turn requirements and technical constraints into clear decisions, a workable plan and checks that the delivered change meets the need  
 > 📝 RFCs, ADRs, code reviews and documentation that support team decisions  
 > 📊 Observability, rollout safety and production readiness  
 > 🤝 Mentoring and technical direction while staying close to the code
