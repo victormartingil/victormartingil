@@ -37,8 +37,7 @@ I help teams make sound architectural decisions without stepping away from imple
 | Area | Tools & Technologies |
 |------|----------------------|
 | Languages | Java 21+ (primary), Python (3 years in backend, automation and applied AI), Kotlin (JVM ecosystem exposure) |
-| Backend | Spring Boot, Spring Cloud, Spring Security, FastAPI, REST APIs |
-| Architecture | DDD, Hexagonal Architecture, Clean Architecture, Microservices, Event-Driven Systems |
+| Backend | Spring Boot, Spring Cloud, Spring Security, FastAPI, REST APIs || Architecture | DDD, Hexagonal Architecture, Clean Architecture, Microservices, Event-Driven Systems, Spec-Driven Development |
 | Data & Messaging | Kafka, PostgreSQL, MongoDB, Redis |
 | Cloud & Platform | GCP/GKE, AWS, Kubernetes, Docker, CI/CD |
 | Quality & Testing | TDD, JUnit 5, Mockito, AssertJ, Testcontainers, WireMock |
@@ -53,8 +52,7 @@ I help teams make sound architectural decisions without stepping away from imple
 I combine architecture work with implementation and delivery:
 
 > 🧱 Clear boundaries, maintainable designs and explicit architectural trade-offs  
-> 🧪 Automated testing across unit, integration and end-to-end levels  
-> 📝 Spec-driven delivery: short written specifications that turn requirements and technical constraints into clear decisions, a workable plan and checks that the delivered change meets the need  
+> 🧪 Automated testing across unit, integration and end-to-end levels  > 📝 **Spec-Driven Development:** I turn requirements and technical constraints into specifications, implementation plans, repository guidance and checks that the delivered change meets the agreed need.  
 > 📝 RFCs, ADRs, code reviews and documentation that support team decisions  
 > 📊 Observability, rollout safety and production readiness  
 > 🤝 Mentoring and technical direction while staying close to the code
