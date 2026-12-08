@@ -1,8 +1,8 @@
 <h1 align="center">👋 Hi, I'm Víctor Martín</h1>
 
 <p align="center">
-  <b>Senior Backend Engineer | Java & Python | Software Architecture & Applied AI</b><br>
-  Java & Spring Boot · Python & FastAPI · System Design · Cloud-Native Delivery · Applied AI
+  <b>Senior Backend Engineer | Java & Spring Boot</b><br>
+  Distributed Systems · Kafka · Hexagonal Architecture · Technical Leadership
 </p>
 
 <p align="center">
@@ -14,102 +14,28 @@
 
 ---
 
-## 🧠 About Me
+I have spent 10+ years building and modernising distributed Java and Spring Boot systems in retail, logistics, e-commerce, banking and insurance.
 
-I'm a **Senior Backend Engineer** with **10+ years of experience** designing, modernising and delivering backend systems in complex enterprise environments. **Java/Spring Boot** is my primary backend stack. During the last three years, I have also built backend services, automation and applied AI workflows with **Python/FastAPI**.
+## Core stack
 
-My core expertise includes:
+| Area | Tools and practices |
+|---|---|
+| Backend | Java 17/21/25, Spring Boot, Spring Cloud, Spring Security |
+| Architecture | Microservices, Hexagonal Architecture, DDD, event-driven design |
+| Messaging and data | Kafka, PostgreSQL, MongoDB, Redis |
+| Cloud and delivery | AWS, GCP/GKE, Kubernetes, Docker, GitHub Actions |
+| Testing | JUnit, Mockito, Testcontainers, Cucumber, Karate |
+| Operations | Prometheus, Grafana, logs, metrics and alerts |
 
-- ☕ **Java 21+ and Spring Boot** microservices, REST APIs and backend platforms
-- 🐍 **Python/FastAPI** for backend services, automation, tooling and applied AI workflows
-- 🧱 **Domain-Driven Design**, **Hexagonal Architecture** and event-driven systems
-- 📨 **Kafka** and reliable synchronous/asynchronous integrations
-- ☁️ Cloud-native backend delivery with **GCP, AWS, Kubernetes and Docker**
-- 🧭 Architecture decisions, **RFCs/ADRs**, mentoring and code reviews
-- 🤖 Applied AI integration with LLM-backed services, LangGraph, RAG and tool orchestration
+## How I work
 
-I help teams make sound architectural decisions without stepping away from implementation, reviews or delivery.
+- Clear domain boundaries and explicit contracts before code.
+- Decisions written down: RFCs, ADRs, C4 and sequence diagrams.
+- Reviews and mentoring as part of delivery.
+- AI coding agents (Claude Code, Codex, GitHub Copilot, MCP) with human review and verification.
 
----
+## Selected repositories
 
-## 🚀 Tech Stack
-
-| Area | Tools & Technologies |
-|------|----------------------|
-| Languages | Java 21+ (primary), Python (3 years in backend, automation and applied AI), Kotlin (JVM ecosystem exposure) |
-| Backend | Spring Boot, Spring Cloud, Spring Security, FastAPI, REST APIs |
-| Architecture | DDD, Hexagonal Architecture, Clean Architecture, Microservices, Event-Driven Systems, Spec-Driven Development |
-| Data & Messaging | Kafka, PostgreSQL, MongoDB, Redis |
-| Cloud & Platform | GCP/GKE, AWS, Kubernetes, Docker, CI/CD |
-| Quality & Testing | TDD, JUnit 5, Mockito, AssertJ, Testcontainers, WireMock |
-| AI & Integration | LLM Integration, RAG, LangGraph, MCP, Tool Orchestration |
-| Observability & Security | Grafana, Prometheus, CloudWatch, OAuth 2.0, JWT |
-| Architecture Docs | OpenAPI, C4 Model, RFCs, ADRs, Markdown specifications, Sequence Diagrams |
-
----
-
-## 🧪 Architecture, Quality & Delivery
-
-I combine architecture work with implementation and delivery:
-
-> 🧱 Clear boundaries, maintainable designs and explicit architectural trade-offs  
-> 🧪 Automated testing across unit, integration and end-to-end levels  
-> 📝 **Spec-Driven Development:** I turn requirements and technical constraints into specifications, implementation plans, repository guidance and checks that the delivered change meets the agreed need.  
-> 📝 RFCs, ADRs, code reviews and documentation that support team decisions  
-> 📊 Observability, rollout safety and production readiness  
-> 🤝 Mentoring and technical direction while staying close to the code
-
----
-
-## 🤖 Applied AI Integration
-
-I integrate AI capabilities into real backend and enterprise workflows with the same engineering discipline applied to production systems:
-
-- 🔗 LLM-enabled backend workflows built with **Python and FastAPI**
-- 🔍 **RAG-style retrieval** for product and domain knowledge
-- 🧠 **LangGraph** orchestration with explicit backend fallbacks
-- 🛠️ **MCP and tool orchestration** for agentic systems
-- 🔐 Security, observability, evaluation, reliable fallbacks and production readiness
-
----
-
-## 📂 Featured Project
-
-### [🥥 Corbat COCO](https://github.com/corbat-tech/coco)
-
-**Corbat COCO is an open-source CLI coding agent and reusable agent runtime for real-world automation.**
-
-- 🔄 Multi-step execution: inspect, plan, implement, test and refine
-- ✅ Quality convergence with configurable validation thresholds
-- 🧠 Multi-provider model support
-- 🛡️ Configurable tools, permissions, sessions, events and workflows
-- 🔌 MCP integration and extensible skills
-
-> Built for real repositories and reusable agent-powered products, not only isolated demos.
-
----
-
-## 👥 Technical Leadership & Collaboration
-
-I work at the intersection of architecture and delivery, actively contributing to:
-
-- 🧭 Technical direction and architecture decision-making
-- 📝 RFCs, ADRs and system design
-- 🔍 Code reviews, mentoring and engineering quality
-- 🤝 Cross-functional delivery and team enablement
-- 🚀 CI/CD, observability and safe production rollouts
-
----
-
-## 📬 Contact
-
-- 🌐 Website: [www.victormartingil.com](https://www.victormartingil.com)
-- 📄 CV: [www.victormartingil.com/cv](https://www.victormartingil.com/cv)
-- 📫 Email: [victormartingil@gmail.com](mailto:victormartingil@gmail.com)
-- 💼 LinkedIn: [linkedin.com/in/victor-martin-a1464397](https://www.linkedin.com/in/victor-martin-a1464397)
-
----
-
-<p align="center">
-  <i>Designing and delivering production-ready backend systems with pragmatic AI integration.</i>
-</p>
+- [basic-hexagonal-architecture-example](https://github.com/victormartingil/basic-hexagonal-architecture-example): Hexagonal Architecture with Java and Spring Boot.
+- [prices-service](https://github.com/victormartingil/prices-service): API-first service with Hexagonal Architecture and TDD.
+- [Corbat COCO](https://github.com/corbat-tech/coco): open-source coding agent and runtime.
